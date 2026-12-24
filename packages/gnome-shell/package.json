@@ -710,6 +710,17 @@
       }
     },
     "./ui/screenShield/ambient": "./dist/ui/screenShield-ambient.d.ts",
+    "./ui/scripting": {
+      "import": {
+        "types": "./dist/ui/scripting.d.ts",
+        "default": "./dist/ui/scripting.js"
+      },
+      "require": {
+        "types": "./dist/ui/scripting.d.ts",
+        "default": "./dist/ui/scripting.cjs"
+      }
+    },
+    "./ui/scripting/ambient": "./dist/ui/scripting-ambient.d.ts",
     "./ui/search": {
       "import": {
         "types": "./dist/ui/search.d.ts",
